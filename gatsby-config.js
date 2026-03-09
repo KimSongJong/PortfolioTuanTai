@@ -1,13 +1,14 @@
 const config = require('./src/config');
 
 module.exports = {
+  pathPrefix: '/PortfolioTuanTai',
   siteMetadata: {
-    title: 'Brittany Chiang',
+    title: 'Doan Tuan Tai',
     description:
-      'Brittany Chiang is a software engineer who specializes in building (and occasionally designing) exceptional digital experiences.',
-    siteUrl: 'https://brittanychiang.com', // No trailing slash allowed!
+      'Doan Tuan Tai is a web developer, game developer, and broadcast & operation technician specializing in React, NestJS, Python, and Java.',
+    siteUrl: 'https://KimSongJong.github.io/PortfolioTuanTai', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
-    twitterUsername: '@bchiang7',
+    twitterUsername: '@songjong_t',
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
@@ -20,8 +21,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: 'Brittany Chiang',
-        short_name: 'Brittany Chiang',
+        name: 'Doan Tuan Tai',
+        short_name: 'Tuan Tai',
         start_url: '/',
         background_color: config.colors.darkNavy,
         theme_color: config.colors.navy,

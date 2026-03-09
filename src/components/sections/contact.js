@@ -60,8 +60,9 @@ const Contact = () => {
       <h2 className="title">Get In Touch</h2>
 
       <p>
-        Although I’m not currently looking for any new opportunities, my inbox is always open.
-        Whether you have a question or just want to say hi, I’ll try my best to get back to you!
+        I am always open to new opportunities, interesting projects, or just a good conversation.
+        Whether you want to collaborate on something, ask about my work, or just say hi, my inbox
+        is always open!
       </p>
 
       <a className="email-link" href={`mailto:${email}`}>

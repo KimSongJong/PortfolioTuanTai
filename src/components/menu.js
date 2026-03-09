@@ -266,7 +266,7 @@ const Menu = () => {
               </ol>
             )}
 
-            <a href="/resume.pdf" className="resume-link">
+            <a href="/" onClick={e => e.preventDefault()} className="resume-link">
               Resume
             </a>
           </nav>
