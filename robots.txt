@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://kimsongjong.github.io/PortfolioTuanTai/sitemap-index.xml
+Host: https://kimsongjong.github.io
